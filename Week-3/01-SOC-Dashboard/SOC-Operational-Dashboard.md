@@ -23,9 +23,6 @@ The dashboard consists of five visualization panels:
 
 Tracks the overall rate of security alerts over time, helping identify unusual spikes in activity.
 
-**Evidence:**
-
-![Alert Volume Over Time](Images/Widget%201%20Alert%20Volume%20Over%20Time/1.png)
 
 ### 3.2 Top Attackers (Source IP)
 
@@ -43,7 +40,7 @@ Breaks down security alerts by Wazuh rule level, highlighting the proportion of 
 
 Summarizes detected activity by MITRE ATT&CK technique, providing an overview of adversary behavior patterns observed in the environment.
 
-## 4. Dashboard Screenshots
+## 4. Final Dashboard Screenshots
 
 The following screenshots demonstrate the final SOC Operational Dashboard configuration and its visualizations.
 
